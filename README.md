@@ -1,5 +1,7 @@
 # FlowPilot – Enterprise Workflow Automation
 
+[![CI](https://github.com/Disha27-12/flowpilot-workflow-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/Disha27-12/flowpilot-workflow-automation/actions/workflows/ci.yml)
+
 A full-stack workflow management application designed to streamline employee requests, multi-level approvals, and audit tracking through a modern analytics dashboard.
 
 ## Features
@@ -154,3 +156,9 @@ This application is a local development and portfolio demonstration. Additional 
 Disha Patel
 
 GitHub: https://github.com/Disha27-12
+
+### Continuous Integration
+
+Automated testing and build validation using GitHub Actions.
+
+![CI Pipeline](screenshots/ci-pipeline.png)
